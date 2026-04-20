@@ -1,0 +1,41 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F5F6F7"/>
+  <rect x="56" y="48" width="1168" height="624" rx="24" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="92" y="84" width="42" height="42" rx="8" fill="#343A40"/>
+  <text x="150" y="111" fill="#1F2328" font-family="Segoe UI, Arial" font-size="22" font-weight="700">Smart Bill Analyzer</text>
+  <text x="924" y="111" fill="#61666D" font-family="Segoe UI, Arial" font-size="18" font-weight="600">Features</text>
+  <text x="1026" y="111" fill="#61666D" font-family="Segoe UI, Arial" font-size="18" font-weight="600">Tips</text>
+  <rect x="1100" y="82" width="86" height="46" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="1122" y="111" fill="#166B63" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Login</text>
+
+  <text x="92" y="204" fill="#166B63" font-family="Segoe UI, Arial" font-size="15" font-weight="800">RECEIPT ANALYSIS</text>
+  <text x="92" y="273" fill="#1F2328" font-family="Segoe UI, Arial" font-size="54" font-weight="800">Review bills clearly</text>
+  <text x="92" y="334" fill="#1F2328" font-family="Segoe UI, Arial" font-size="54" font-weight="800">and compare prices.</text>
+  <text x="94" y="383" fill="#61666D" font-family="Segoe UI, Arial" font-size="21">Turn receipts into structured records, verify totals,</text>
+  <text x="94" y="417" fill="#61666D" font-family="Segoe UI, Arial" font-size="21">and compare products before the next purchase.</text>
+  <rect x="92" y="462" width="118" height="50" rx="8" fill="#343A40"/>
+  <text x="128" y="494" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Login</text>
+  <rect x="224" y="462" width="132" height="50" rx="8" fill="#E9F2F0"/>
+  <text x="253" y="494" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Register</text>
+
+  <rect x="654" y="170" width="492" height="366" rx="16" fill="#FBFCFC" stroke="#D7DCE0"/>
+  <rect x="654" y="170" width="492" height="58" rx="16" fill="#FFFFFF"/>
+  <circle cx="688" cy="199" r="7" fill="#B44B4B"/>
+  <text x="714" y="205" fill="#61666D" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Receipt review</text>
+  <text x="1076" y="205" fill="#1F2328" font-family="Segoe UI, Arial" font-size="17" font-weight="700">00:32</text>
+  <rect x="654" y="474" width="492" height="62" rx="0" fill="#FFFFFF"/>
+  <text x="682" y="512" fill="#61666D" font-family="Segoe UI, Arial" font-size="18" font-weight="650">Review the bill, confirm items, compare prices.</text>
+  <circle cx="774" cy="322" r="38" fill="#C58D70"/>
+  <rect x="714" y="370" width="120" height="96" rx="26" fill="#166B63"/>
+  <rect x="867" y="292" width="132" height="170" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="891" y="323" width="84" height="11" rx="5.5" fill="#D8E0E4"/>
+  <rect x="891" y="351" width="68" height="11" rx="5.5" fill="#D8E0E4"/>
+  <rect x="891" y="379" width="92" height="11" rx="5.5" fill="#D8E0E4"/>
+  <text x="891" y="430" fill="#B44B4B" font-family="Segoe UI, Arial" font-size="28" font-weight="800">INR 2,840</text>
+  <rect x="928" y="244" width="176" height="52" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="950" y="277" fill="#B44B4B" font-family="Segoe UI, Arial" font-size="17" font-weight="800">Total looks high?</text>
+  <rect x="979" y="398" width="142" height="80" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="979" y="398" width="142" height="5" fill="#166B63"/>
+  <text x="1000" y="433" fill="#61666D" font-family="Segoe UI, Arial" font-size="15">Checking items</text>
+  <text x="1000" y="459" fill="#166B63" font-family="Segoe UI, Arial" font-size="17" font-weight="800">Ready</text>
+</svg>

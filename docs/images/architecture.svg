@@ -1,0 +1,35 @@
+<svg width="1280" height="520" viewBox="0 0 1280 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="520" fill="#F5F6F7"/>
+  <rect x="70" y="78" width="220" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="124" y="132" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">React UI</text>
+  <text x="112" y="164" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Vite frontend</text>
+  <path d="M290 138H420" stroke="#166B63" stroke-width="4"/>
+  <path d="M420 138L404 128V148L420 138Z" fill="#166B63"/>
+
+  <rect x="420" y="78" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="478" y="132" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Spring Boot API</text>
+  <text x="468" y="164" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">JWT, REST, services</text>
+  <path d="M670 138H800" stroke="#166B63" stroke-width="4"/>
+  <path d="M800 138L784 128V148L800 138Z" fill="#166B63"/>
+
+  <rect x="800" y="78" width="200" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="846" y="132" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">PostgreSQL</text>
+  <text x="840" y="164" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Bills and users</text>
+
+  <rect x="420" y="292" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="486" y="346" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">OCR Service</text>
+  <text x="482" y="378" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Tess4J receipt text</text>
+  <path d="M545 198V292" stroke="#343A40" stroke-width="4"/>
+
+  <rect x="800" y="292" width="200" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="846" y="346" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Ollama</text>
+  <text x="850" y="378" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Gemma parser</text>
+  <path d="M670 352H800" stroke="#343A40" stroke-width="4"/>
+  <path d="M800 352L784 342V362L800 352Z" fill="#343A40"/>
+
+  <rect x="1040" y="292" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="1082" y="346" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Serper</text>
+  <text x="1075" y="378" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Online prices</text>
+  <path d="M1000 352H1040" stroke="#343A40" stroke-width="4"/>
+  <path d="M1040 352L1024 342V362L1040 352Z" fill="#343A40"/>
+</svg>

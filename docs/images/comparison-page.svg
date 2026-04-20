@@ -1,0 +1,40 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F5F6F7"/>
+  <rect x="56" y="48" width="1168" height="624" rx="24" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="92" y="112" fill="#166B63" font-family="Segoe UI, Arial" font-size="15" font-weight="800">ONLINE COMPARISON</text>
+  <text x="92" y="170" fill="#1F2328" font-family="Segoe UI, Arial" font-size="42" font-weight="800">Review price matches</text>
+
+  <rect x="92" y="222" width="524" height="374" rx="10" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="124" y="272" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Bill result</text>
+  <rect x="124" y="306" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="148" y="339" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Store</text>
+  <text x="444" y="339" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Retail Store</text>
+  <rect x="124" y="374" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="148" y="407" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Total</text>
+  <text x="457" y="407" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">INR 2,522</text>
+  <rect x="124" y="442" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="148" y="475" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Source</text>
+  <text x="482" y="475" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">SCANNED</text>
+  <rect x="124" y="510" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="148" y="543" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">4 products saved</text>
+
+  <rect x="664" y="222" width="524" height="374" rx="10" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="696" y="272" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Comparison report</text>
+  <rect x="696" y="306" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="720" y="339" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Online savings</text>
+  <text x="1025" y="339" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">INR 1,525</text>
+  <rect x="696" y="374" width="460" height="52" rx="8" fill="#F4F7F6" stroke="#D7DCE0"/>
+  <text x="720" y="407" fill="#61666D" font-family="Segoe UI, Arial" font-size="18">4 products found</text>
+  <text x="1040" y="407" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Page 1 of 4</text>
+  <rect x="696" y="442" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="720" y="475" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Corn flakes</text>
+  <text x="1012" y="475" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">INR 315 saved</text>
+  <rect x="696" y="510" width="460" height="52" rx="8" fill="#F7FAF9" stroke="#D7DCE0"/>
+  <text x="720" y="543" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18">Best match: bigbasket.com</text>
+  <text x="1064" y="543" fill="#166B63" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Open</text>
+  <rect x="870" y="616" width="94" height="42" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="887" y="643" fill="#8AA6A1" font-family="Segoe UI, Arial" font-size="16" font-weight="800">Previous</text>
+  <text x="988" y="643" fill="#1F2328" font-family="Segoe UI, Arial" font-size="17" font-weight="800">1 / 4</text>
+  <rect x="1048" y="616" width="82" height="42" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="1073" y="643" fill="#166B63" font-family="Segoe UI, Arial" font-size="16" font-weight="800">Next</text>
+</svg>

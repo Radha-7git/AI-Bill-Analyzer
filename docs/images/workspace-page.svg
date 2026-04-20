@@ -1,0 +1,27 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F5F6F7"/>
+  <rect x="56" y="52" width="1168" height="616" rx="24" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="92" y="116" fill="#166B63" font-family="Segoe UI, Arial" font-size="15" font-weight="800">WORKSPACE</text>
+  <text x="92" y="174" fill="#1F2328" font-family="Segoe UI, Arial" font-size="42" font-weight="800">Create a bill record</text>
+  <text x="92" y="212" fill="#61666D" font-family="Segoe UI, Arial" font-size="20">Use manual entry or upload a receipt file, then compare the saved bill.</text>
+
+  <rect x="92" y="270" width="530" height="314" rx="10" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="124" y="324" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Manual bill</text>
+  <text x="124" y="358" fill="#61666D" font-family="Segoe UI, Arial" font-size="17">Enter receipt items when reviewing by hand.</text>
+  <rect x="124" y="395" width="466" height="48" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="144" y="425" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Store name</text>
+  <rect x="124" y="466" width="196" height="46" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="332" y="466" width="92" height="46" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="436" y="466" width="154" height="46" rx="8" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <rect x="124" y="532" width="466" height="50" rx="8" fill="#343A40"/>
+  <text x="279" y="564" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Save manual bill</text>
+
+  <rect x="658" y="270" width="530" height="314" rx="10" fill="#FFFFFF" stroke="#D7DCE0"/>
+  <text x="690" y="324" fill="#1F2328" font-family="Segoe UI, Arial" font-size="24" font-weight="800">Upload bill</text>
+  <text x="690" y="358" fill="#61666D" font-family="Segoe UI, Arial" font-size="17">Upload a receipt file and create a bill record.</text>
+  <rect x="690" y="394" width="466" height="124" rx="8" fill="#F4FAF8" stroke="#166B63" stroke-dasharray="8 8"/>
+  <text x="834" y="452" fill="#1F2328" font-family="Segoe UI, Arial" font-size="19" font-weight="800">Choose a bill file</text>
+  <text x="783" y="486" fill="#61666D" font-family="Segoe UI, Arial" font-size="16">Use a clear image or PDF for best results</text>
+  <rect x="690" y="532" width="466" height="50" rx="8" fill="#E9F2F0"/>
+  <text x="844" y="564" fill="#1F2328" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Upload and analyze</text>
+</svg>
